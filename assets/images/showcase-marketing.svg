@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Digital marketing SEO and creative design illustration">
+  <rect width="800" height="450" fill="#F5F7FB"/>
+  <rect x="64" y="42" width="672" height="366" rx="20" fill="#ffffff" stroke="#DCE3EE" stroke-width="2"/>
+  <!-- Left Creative Card -->
+  <rect x="92" y="74" width="290" height="302" rx="16" fill="#1C2A4C"/>
+  <circle cx="156" cy="146" r="36" fill="#F9C31F"/>
+  <circle cx="186" cy="146" r="24" fill="#1FAD6B" opacity="0.9"/>
+  <rect x="120" y="208" width="180" height="14" rx="7" fill="#ffffff"/>
+  <rect x="120" y="234" width="220" height="10" rx="5" fill="rgba(255,255,255,0.55)"/>
+  <rect x="120" y="256" width="190" height="10" rx="5" fill="rgba(255,255,255,0.35)"/>
+  <rect x="120" y="300" width="128" height="36" rx="18" fill="#F9C31F"/>
+  <!-- Right Growth Bars & Search Card -->
+  <rect x="406" y="74" width="302" height="138" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="430" y="96" width="254" height="32" rx="16" fill="#ffffff" stroke="#CBD5E1"/>
+  <circle cx="452" cy="112" r="7" fill="none" stroke="#1C2A4C" stroke-width="2.5"/>
+  <rect x="472" y="108" width="140" height="8" rx="4" fill="#1C2A4C"/>
+  <rect x="430" y="146" width="120" height="10" rx="5" fill="#1FAD6B"/>
+  <rect x="430" y="166" width="210" height="8" rx="4" fill="#94A3B8"/>
+
+  <rect x="406" y="232" width="302" height="144" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="438" y="316" width="32" height="40" rx="6" fill="#CBD5E1"/>
+  <rect x="488" y="294" width="32" height="62" rx="6" fill="#1F3B7D"/>
+  <rect x="538" y="276" width="32" height="80" rx="6" fill="#1FAD6B"/>
+  <rect x="588" y="256" width="32" height="100" rx="6" fill="#F9C31F"/>
+  <rect x="638" y="266" width="32" height="90" rx="6" fill="#1C2A4C"/>
+</svg>

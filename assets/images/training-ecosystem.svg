@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" role="img" aria-label="Global Horizon Infotech integrated delivery and IT training ecosystem">
+  <defs>
+    <linearGradient id="ecoBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F1A33"/>
+      <stop offset="100%" stop-color="#1C2A4C"/>
+    </linearGradient>
+  </defs>
+  <rect width="760" height="540" rx="28" fill="url(#ecoBg)"/>
+  <!-- Subtle grid -->
+  <g stroke="rgba(255,255,255,0.06)" stroke-width="1">
+    <line x1="0" y1="135" x2="760" y2="135"/>
+    <line x1="0" y1="270" x2="760" y2="270"/>
+    <line x1="0" y1="405" x2="760" y2="405"/>
+    <line x1="190" y1="0" x2="190" y2="540"/>
+    <line x1="380" y1="0" x2="380" y2="540"/>
+    <line x1="570" y1="0" x2="570" y2="540"/>
+  </g>
+  <!-- Top Workspace Card -->
+  <rect x="44" y="44" width="672" height="220" rx="20" fill="#132040" stroke="rgba(255,255,255,0.12)"/>
+  <rect x="74" y="72" width="142" height="26" rx="13" fill="#F9C31F"/>
+  <text x="145" y="89" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="11" font-weight="800" fill="#0F1A33">DELIVERY + LABS</text>
+  <text x="74" y="132" font-family="Poppins, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Engineering Meets Live Training</text>
+  <text x="74" y="162" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="14" fill="#B6C2D9">Web, mobile, cloud &amp; practical mentorship in Lucknow</text>
+  <g transform="translate(74, 192)">
+    <rect x="0" y="0" width="124" height="40" rx="10" fill="rgba(249,195,31,0.14)" stroke="rgba(249,195,31,0.4)"/>
+    <text x="62" y="25" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="12" font-weight="700" fill="#F9C31F">MERN / Full Stack</text>
+    <rect x="138" y="0" width="124" height="40" rx="10" fill="rgba(31,173,107,0.14)" stroke="rgba(31,173,107,0.4)"/>
+    <text x="200" y="25" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="12" font-weight="700" fill="#2DD285">Python &amp; Data</text>
+    <rect x="276" y="0" width="124" height="40" rx="10" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.2)"/>
+    <text x="338" y="25" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">PHP / .NET / Java</text>
+    <rect x="414" y="0" width="144" height="40" rx="10" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.2)"/>
+    <text x="486" y="25" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">Digital Marketing</text>
+  </g>
+  <!-- Bottom Split Cards -->
+  <rect x="44" y="288" width="322" height="208" rx="20" fill="#172547" stroke="rgba(255,255,255,0.12)"/>
+  <circle cx="88" cy="332" r="20" fill="rgba(249,195,31,0.16)" stroke="#F9C31F"/>
+  <text x="88" y="337" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="13" font-weight="800" fill="#F9C31F">01</text>
+  <text x="74" y="384" font-family="Poppins, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Client Software Builds</text>
+  <text x="74" y="414" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="13" fill="#B6C2D9">Production websites, apps, CRM/ERP</text>
+  <text x="74" y="434" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="13" fill="#B6C2D9">tools, and cloud-hosted deployments.</text>
+
+  <rect x="394" y="288" width="322" height="208" rx="20" fill="#172547" stroke="rgba(31,173,107,0.35)"/>
+  <circle cx="438" cy="332" r="20" fill="rgba(31,173,107,0.18)" stroke="#1FAD6B"/>
+  <text x="438" y="337" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="13" font-weight="800" fill="#2DD285">02</text>
+  <text x="424" y="384" font-family="Poppins, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Summer &amp; Vocational Labs</text>
+  <text x="424" y="414" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="13" fill="#B6C2D9">Hands-on internships, apprenticeships,</text>
+  <text x="424" y="434" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="13" fill="#B6C2D9">and live project code reviews.</text>
+</svg>

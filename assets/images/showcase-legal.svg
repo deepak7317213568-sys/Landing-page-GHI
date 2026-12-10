@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Global Lawyers LLP digital presence showcase illustration">
+  <rect width="800" height="450" fill="#EEF2F8"/>
+  <rect x="56" y="36" width="688" height="378" rx="18" fill="#ffffff" stroke="#D5DCE8" stroke-width="2"/>
+  <rect x="56" y="36" width="688" height="40" rx="18" fill="#0F1A33"/>
+  <rect x="56" y="58" width="688" height="18" fill="#0F1A33"/>
+  <circle cx="84" cy="56" r="5" fill="#F9C31F"/>
+  <circle cx="102" cy="56" r="5" fill="#1FAD6B"/>
+  <circle cx="120" cy="56" r="5" fill="#64748B"/>
+  <!-- Editorial Legal Header -->
+  <rect x="86" y="98" width="628" height="156" rx="14" fill="#1C2A4C"/>
+  <circle cx="614" cy="176" r="52" fill="rgba(249,195,31,0.14)" stroke="#F9C31F" stroke-width="2"/>
+  <path d="M614 146 L614 206 M588 164 L640 164 M592 164 L584 186 L600 186 Z M636 164 L628 186 L644 186 Z" stroke="#F9C31F" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+  <rect x="116" y="124" width="120" height="10" rx="5" fill="#F9C31F"/>
+  <rect x="116" y="146" width="320" height="18" rx="9" fill="#ffffff"/>
+  <rect x="116" y="176" width="260" height="10" rx="5" fill="rgba(255,255,255,0.6)"/>
+  <rect x="116" y="202" width="136" height="28" rx="14" fill="#F9C31F"/>
+  <!-- Practice Area Blocks -->
+  <rect x="86" y="274" width="304" height="114" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="108" y="296" width="38" height="38" rx="10" fill="#1C2A4C"/>
+  <rect x="160" y="300" width="150" height="12" rx="6" fill="#1C2A4C"/>
+  <rect x="160" y="320" width="200" height="8" rx="4" fill="#64748B" opacity="0.5"/>
+  <rect x="108" y="352" width="240" height="8" rx="4" fill="#CBD5E1"/>
+
+  <rect x="410" y="274" width="304" height="114" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="432" y="296" width="38" height="38" rx="10" fill="#E6A100"/>
+  <rect x="484" y="300" width="150" height="12" rx="6" fill="#1C2A4C"/>
+  <rect x="484" y="320" width="200" height="8" rx="4" fill="#64748B" opacity="0.5"/>
+  <rect x="432" y="352" width="240" height="8" rx="4" fill="#CBD5E1"/>
+</svg>
